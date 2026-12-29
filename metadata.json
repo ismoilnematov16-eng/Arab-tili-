@@ -1,0 +1,6 @@
+{
+  "name": "ARABIY — Arabic Learning Academy",
+  "description": "Arab tilini A1–C1 bosqichlarida o‘rganish uchun interaktiv akademiya: darslar, lug‘at, grammatika, i’rob, tinglash, suhbat, yozish, testlar va imtihonlar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

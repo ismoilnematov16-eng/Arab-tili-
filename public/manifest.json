@@ -1,0 +1,40 @@
+{
+  "id": "/",
+  "name": "ARABIY — Arabic Learning Academy",
+  "short_name": "ARABIY",
+  "description": "Arab tilini A1–C1 bosqichlarida oflayn va onlayn o‘rganish uchun interaktiv akademiya: darslar, lug‘at, nahu, sarf, qiroat, muhadasa va imtihonlar.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#143230",
+  "background_color": "#f6f3ee",
+  "lang": "uz",
+  "categories": ["education", "books"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
